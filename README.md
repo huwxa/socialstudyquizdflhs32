@@ -1,2 +1,0 @@
-# socialstudyquizdflhs32
-fordflhs32socialdtudies
